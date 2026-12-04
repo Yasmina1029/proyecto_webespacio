@@ -1,0 +1,214 @@
+
+/* Estilo universal de la página, con margen para que así se vea mejor estéticamente */
+* {
+    font: 20px Serif;
+    padding: 7px;
+    margin: 2px;
+    box-sizing: border-box;
+}
+
+/* Estilos generales del cuerpo y fondo de la página */
+/* Contiene imagen de fondo */
+body {
+    background-color: #101b35;
+    background-image: url("estrellas5.jpg");
+    background-repeat: repeat;
+    color: #f2f2f2;
+    line-height: 1.6;
+}
+
+/* Estilos del título principal */
+h1 {
+    /* Uso de un fondo separado, letras mayúsculas y distinto tamaño para destacar el título */
+    /* Incluye color de fondo y texto con fuente personalizada. También se usa position: sticky para mantenerlo visible al desplazarse por la página */
+    box-sizing: border-box;
+    background-color: rgba(227, 241, 241, 0.889);
+    color: #101b35;
+    font-style: italic;
+    text-transform: uppercase;
+    text-align: center;
+    font-weight: bold;
+    font-size: xx-large;
+    letter-spacing: 3px;
+    padding: 20px;
+    margin: 15px;
+    border: 3px solid #83c5d6;
+    border-radius: 12px;
+    box-shadow: 3px 4px 10px rgba(0, 0, 0, 0.4);
+    position: sticky;
+    top: 0;
+    z-index: 1000; /*Hace que el título quede por encima de los elementos*/
+}
+
+/* Estilos de los títulos de los apartados, cambio de fuente para que se distingan */
+h2 {
+    /* Uso de distinto color también para diferenciar los apartados principales */
+    color: rgb(10, 10, 61);
+    font-size: 30px;
+    font-weight: bold;
+    font-style: italic;
+    box-sizing: content-box;
+    background-color: rgba(206, 250, 250, 0.678);
+    text-align: center;
+    padding: 15px;
+    margin: 20px 5px;
+    border: 2px solid #78b9c9;
+    border-radius: 8px;
+    text-shadow: 1px 1px 2px #999999;
+}
+
+/* Estilos de los subtítulos */
+h3 {
+    font-weight: bold;
+    text-decoration: underline;
+    font-size: 24px;
+    color: rgb(75, 204, 221);
+    text-align: left;
+    margin-top: 25px;
+}
+
+/* Estilos de los subtítulos dentro del apartado de la física estelar para distinguir diferentes apartados */
+h4 {
+    color: #b9dce8;
+    font-size: 21px;
+    font-weight: bold;
+    font-style: italic;
+    text-decoration: underline;
+}
+
+/* Estilo de la imagen que será cambiada mediante JS */
+#imagen {
+    width: 500px; /* Cambia el tamaño de la imagen que cambiará al pasar el ratón por encima */
+    transition-delay: 1s; /*Usado para que la transición de la imagen salga en dicho tiempo*/
+}
+
+/* Estilos generales de los párrafos */
+p {
+    text-align: justify;
+    line-height: 1.6;
+    margin: 12px 10px;
+    color: #e6e6e6;
+}
+
+/* Estilos del texto de la imagen que se va a cambiar */
+#cambio {
+    text-align: center;
+}
+
+/* Estilos de los enlaces, más oscuros para diferenciarlos cuando haya títulos o más texto */
+a {
+    color: #2e8797;
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-block; /* Combina elementos de estas líneas y el bloque */
+}
+
+/* Estilos de las listas (índice) */
+ol, ul {
+    margin-left: 30px;
+    padding: 10px;
+}
+
+li {
+    margin: 5px;
+    color: #eeeeee;
+}
+
+/* Estilos de los bloques principales */
+div {
+    background-color: rgba(35, 52, 82, 0.925);
+    width: 90%;
+    max-width: 1100px;
+    margin: 25px auto;
+    padding: 20px;
+    border: 2px solid #547b91;
+    border-radius: 12px;
+    position: relative;
+    box-shadow: 2px 3px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Estilos de la definición inicial */
+.Definición {
+    /* Distintos estilos para destacar la definición principal del tema */
+    background-color: rgba(248, 247, 242, 0.911);
+    color: #172b3a;
+    text-align: center;
+    word-spacing: 2px;
+    width: 90%;
+    margin: 20px auto;
+    padding: 20px;
+    border: 3px solid #83b9c9;
+    border-radius: 12px;
+}
+
+/* Estilos de los párrafos que se encuentran dentro de la definición */
+.Definición p {
+    color: #263746;
+    text-align: center;
+    line-height: 1.5;
+}
+
+/* Estilos de la sección de la autora */
+.autora {
+    /* Uso de un estilo diferente para distinguir los datos de contacto y la autora */
+    font-size: 25px;
+    box-sizing: border-box;
+    border: 2px solid #91b9a0;
+    background-color: rgba(236, 248, 238, 0.89);
+    color: #263d30;
+    padding: 20px;
+    margin: 25px auto;
+    width: 85%;
+    border-radius: 10px;
+    position: relative;
+}
+
+/* Estilos de los párrafos dentro de la sección de la autora */
+.autora p {
+    color: #263d30;
+    text-align: left;
+}
+
+/* Estilos de las imágenes */
+img {
+    display: block;
+    max-width: 90%;
+    height: auto;
+    margin: 20px auto;
+    border: 3px solid #83b9c9;
+    border-radius: 10px;
+    box-shadow: 3px 4px 10px rgba(0, 0, 0, 0.4);
+}
+
+/* Efecto de transparencia en las imágenes al pasar el ratón */
+img:hover {
+    opacity: 0.85;
+}
+
+/* Uso del elemento nuevo :hover. Su función es darle alguna característica nueva a la imagen cuando el ratón pasa por encima de ella. En este caso, se utiliza para aplicar opacidad. */
+/* Es simplemente estético */
+
+/* Estilos de las figuras y sus explicaciones */
+figure {
+    text-align: center;
+    margin: 20px auto;
+    padding: 10px;
+}
+
+/* Estilos de los pies de las imágenes, más pequeños que el resto del texto */
+figcaption {
+    color: #c5dce8;
+    font-style: italic;
+    font-size: 16px;
+    text-align: center;
+}
+
+/* Aviso para navegadores sin JavaScript habilitado */
+noscript {
+    display: block;
+    background-color: #fff0cc;
+    color: #141008;
+    padding: 12px;
+    border: 2px solid #d9a441;
+    text-align: center;
+}
