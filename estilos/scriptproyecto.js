@@ -4,9 +4,9 @@
 const imagen = document.getElementById('imagen'); /* Encuentra la imagen mediante su id y la asigna a la constante imagen. */
 
 imagen.addEventListener('mouseover', function() {
-    imagen.src = 'ciclo estelar.jfif'; // Cambia a la imagen indicada.
+    imagen.src = 'estilos/ciclo estelar.jfif'; // Cambia a la imagen indicada.
 });
 
 imagen.addEventListener('mouseout', function() {
-    imagen.src = 'IMAGEN FÍSICA ESTELAR.jfif'; // Vuelve a la imagen original.
+    imagen.src = 'estilos/IMAGEN FÍSICA ESTELAR.jfif'; // Vuelve a la imagen original.
 });
